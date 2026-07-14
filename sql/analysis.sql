@@ -14,7 +14,7 @@ SELECT
 FROM clean_table
 GROUP BY Outcome;
 
--- Q2: How do Age, SkinThickness, Insulin, Glucose, BloodPressure, and BMI differ between diabetic and non-diabetic patients?
+-- Q2: How does Age, SkinThickness, Insulin, Glucose, BloodPressure, and BMI differ between diabetic and non-diabetic patients?
 -- Excluding null values
 SELECT 
 	CASE 
